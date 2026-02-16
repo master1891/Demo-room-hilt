@@ -15,12 +15,13 @@ ktorSerializationKotlinxJson = "3.4.0"
 lifecycleRuntimeKtx = "2.6.1"
 activityCompose = "1.12.4"
 kotlin = "2.3.10"
-composeBom = "2024.09.00"
+composeBom = "2026.02.00"
 
 hilt = "2.59.1"
 androidx-hilt = "1.3.0"
 ksp = "2.3.5"
 room-version = "2.8.4"
+versionNavigation3 = "1.0.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -58,6 +59,10 @@ ktor-serialization-kotlinx-json = { module = "io.ktor:ktor-serialization-kotlinx
 room-runtime = { module = "androidx.room:room-runtime", version.ref = "room-version" }
 room-compiler = { module = "androidx.room:room-compiler", version.ref = "room-version" }
 room-testing = { module = "androidx.room:room-testing", version.ref = "room-version" }
+
+##Navigation3
+androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref  = "versionNavigation3" }
+androidx-navigation3-ui = { module = "androidx.navigation3:navigation3-ui", version.ref  = "versionNavigation3" }
 
 
 [plugins]

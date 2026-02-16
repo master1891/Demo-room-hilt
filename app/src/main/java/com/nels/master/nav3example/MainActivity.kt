@@ -10,6 +10,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.nels.master.nav3example.ui.home.HomeGridMovies
 import com.nels.master.nav3example.ui.home.HomeScreen
+import com.nels.master.nav3example.ui.nav3.basic.BasicNavigation
 import com.nels.master.nav3example.ui.theme.Nav3ExampleTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -21,8 +22,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             Nav3ExampleTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    //HomeScreen(Modifier.padding(innerPadding))
-                    HomeGridMovies(Modifier.padding(innerPadding))
+                    BasicNavigation()
                 }
             }
         }
