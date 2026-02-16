@@ -4,7 +4,7 @@ import com.nels.master.nav3example.data.network.home.RemoteMovie
 import com.nels.master.nav3example.domain.Movie
 import javax.inject.Inject
 
-class MoviesRepository @Inject constructor(
+class MoviesRepository(
     private val moviesService: MoviesService
 ) {
 
@@ -16,7 +16,6 @@ class MoviesRepository @Inject constructor(
         moviesService.fetchMoviesPopularMovies().results.map { it.toDomainMovie() }
 
 }
-
 
 fun RemoteMovie.toDomainMovie(): Movie {
     return Movie(

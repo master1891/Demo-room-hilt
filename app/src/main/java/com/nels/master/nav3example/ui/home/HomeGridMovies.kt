@@ -21,12 +21,13 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import coil3.compose.AsyncImage
 import com.nels.master.nav3example.domain.Movie
+import org.koin.androidx.compose.koinViewModel
 
 
 @Composable
 fun HomeGridMovies(
     modifier: Modifier = Modifier,
-    vm: HomeViewModel = hiltViewModel()
+    vm: HomeViewModel = koinViewModel()
 ) {
     val uiState = vm.uiState
 

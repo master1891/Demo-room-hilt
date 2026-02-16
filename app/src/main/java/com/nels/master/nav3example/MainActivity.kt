@@ -13,7 +13,6 @@ import com.nels.master.nav3example.ui.home.HomeScreen
 import com.nels.master.nav3example.ui.theme.Nav3ExampleTheme
 import dagger.hilt.android.AndroidEntryPoint
 
-@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -21,8 +20,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             Nav3ExampleTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    //HomeScreen(Modifier.padding(innerPadding))
-                    HomeGridMovies(Modifier.padding(innerPadding))
+                    HomeScreen(Modifier.padding(innerPadding))
+                    //HomeGridMovies(Modifier.padding(innerPadding))
                 }
             }
         }

@@ -19,11 +19,12 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.nels.master.nav3example.data.local.database.User
+import org.koin.androidx.compose.koinViewModel
 
 @Composable
 fun HomeScreen(
     modifier: Modifier = Modifier,
-    vm: HomeViewModel = hiltViewModel()
+    vm: HomeViewModel = koinViewModel()
 ) {
     Box(
         modifier = modifier,

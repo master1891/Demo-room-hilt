@@ -14,10 +14,10 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
-@HiltViewModel
-class HomeViewModel @Inject constructor(
-    private val userDao: UserDao,
-    private val repository: MoviesRepository
+
+class HomeViewModel(
+    private val repository: MoviesRepository,
+    private val userDao: UserDao
 )  : ViewModel(){
 
     var uiState: HomeUiState by mutableStateOf(HomeUiState())
@@ -29,12 +29,13 @@ class HomeViewModel @Inject constructor(
 
 
 
-
     fun insertUser(user: User){
         viewModelScope.launch {
             userDao.insertUser(user)
         }
     }
+
+
 
 
     fun getMovies(){
